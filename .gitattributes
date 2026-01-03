@@ -1,0 +1,18 @@
+# Auto-detect text files and normalize line endings to LF in the repository
+* text=auto
+
+# Explicitly ensure common source and text files use LF in the repo
+*.c    text eol=lf
+*.h    text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.sh   text eol=lf
+
+# Treat common binary files as binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.exe  binary
+*.dll  binary
